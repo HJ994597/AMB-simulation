@@ -1,0 +1,10 @@
+# MATLAB / Simulink generated cache files
+slprj/
+*.slxc
+
+# MATLAB autosave and temporary files
+*.asv
+*.m~
+
+# Office lock files
+~$*
