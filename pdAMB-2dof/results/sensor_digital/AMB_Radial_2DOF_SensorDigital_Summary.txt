@@ -1,0 +1,42 @@
+Radial 2-DOF AMB Sensor/Digital-Control Extension Summary
+Date: 2026-06-10
+
+Sensor assumptions:
+  Position noise std: 1 um
+  Velocity noise std: 0.01 mm/s
+  Sensor low-pass tau: 0.5 ms
+  Control sample time: 0.1 ms
+  Control delay: 0.2 ms
+
+Ideal feedback metrics:
+  Maximum radius: 0.00589569266 mm
+  Steady RMS radius: 0.000757167821 mm
+  Peak actual current: 0.480132628 A
+  Maximum current tracking error: 0.0851356796 A
+  Peak amplifier voltage: 6.71454467 V
+  Voltage saturation ratio: 0 %
+  Current reference saturation ratio: 0 %
+  Dominant frequency: 214.978502 Hz
+  Frequency error ratio: 0.779152854 %
+  Stable: 1
+
+Sensor/digital feedback metrics:
+  Maximum radius: 0.00625050613 mm
+  Steady RMS radius: 0.000817185549 mm
+  Peak actual current: 0.477109352 A
+  Maximum current tracking error: 0.105628578 A
+  Peak amplifier voltage: 8.4300922 V
+  Voltage saturation ratio: 0 %
+  Current reference saturation ratio: 0 %
+  Dominant frequency: 322.72668 Hz
+  Frequency error ratio: 48.9507753 %
+  Stable: 1
+
+Measurement error metrics:
+  X measurement RMS error: 0.557023 um
+  Y measurement RMS error: 0.574534 um
+  X velocity measurement RMS error: 0.640756 mm/s
+  Y velocity measurement RMS error: 0.622361 mm/s
+
+Conclusion:
+  Sensor/digital feedback case remains stable under current assumptions.

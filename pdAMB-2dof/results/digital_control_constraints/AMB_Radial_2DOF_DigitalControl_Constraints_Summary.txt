@@ -1,0 +1,52 @@
+Radial 2-DOF AMB Digital-Control Design Constraints
+Date: 2026-06-10
+
+DESIGN STAGE
+Convert nonlinear sensor/digital sweep results into preliminary controller implementation constraints.
+
+CONFIRMED OPERATING POINT
+Speed: 13000 rpm; synchronous frequency: 216.667 Hz.
+Acceptance: max radius < 0.300 mm; steady RMS radius < 0.010 mm; voltage/current-reference saturation < 5.0 %.
+
+CALCULATION RESULTS
+Moderate sweep stable rate: 100.0 % (81 cases).
+Stress sweep stable rate: 11.1 % (81 cases).
+
+Position sensor noise std [um]
+  Level A recommended: <= 2
+  Level B conditional: > 2 to 10
+  Level C redesign: > 10
+  Basis: Moderate grid passed through 10 um, but stress failures increase above 10 um
+Sensor LPF time constant [ms]
+  Level A recommended: 0.3 to 1.0
+  Level B conditional: > 1 to 2
+  Level C redesign: > 2
+  Basis: 0.5 to 1 ms gives useful filtering without the 5 ms stress-grid lag
+Controller sample time [ms]
+  Level A recommended: <= 0.2
+  Level B conditional: > 0.2 to 1
+  Level C redesign: > 1
+  Basis: 0.2 ms gives 5 kHz sampling and 23.1 samples per synchronous cycle
+Total control delay [ms]
+  Level A recommended: <= 0.2
+  Level B conditional: > 0.2 to 2
+  Level C redesign: > 2
+  Basis: 0.2 ms contributes about 15.6 deg synchronous delay phase
+
+EMPIRICAL REGION STATISTICS
+A_recommended: 8 cases, 8 stable, stable rate 100.0 %.
+B_conditional: 77 cases, 77 stable, stable rate 100.0 %.
+C_redesign: 77 cases, 5 stable, stable rate 6.5 %.
+
+ENGINEERING INTERPRETATION
+Level A is the target specification for the next variable-speed model and controller implementation.
+Level B is not a general guarantee. Each combined parameter set must pass nonlinear simulation and HIL tests.
+Level C indicates that the present PID/current-loop structure has insufficient demonstrated margin.
+Large sampling time, computation delay, and filter lag must not be allocated independently because their phase lags accumulate.
+
+ITEMS REQUIRING VALIDATION
+1. Replace assumed sensor noise with measured PSD and bias/drift data.
+2. Measure ADC, computation, PWM update, and communication delay separately.
+3. Verify phase/gain margin using a linearized discrete plant and discrete controller.
+4. Verify the constraints under speed ramp, parameter uncertainty, and power-amplifier nonlinearity.
+5. Confirm the final constraints by controller-in-the-loop or hardware-in-the-loop testing.

@@ -1,0 +1,109 @@
+Radial 2-DOF AMB PID Tuning Sweep Summary
+Date: 2026-06-10
+
+Sweep variables: Kp_r=[1.5e4,2.5e4,3.5e4], Ki_r=[5e4,1e5,2e5], Kd_r=[150,250,400]
+Scenarios per PID set: return-to-center transient and fixed-speed unbalance operation.
+
+Total PID sets: 27
+Stable PID sets: 26
+Failed PID sets: 1
+
+Recommended PID set by composite score:
+  Case_ID: 17
+  Kp_r: 25000
+  Ki_r: 200000
+  Kd_r: 250
+  Return_MaxRadius_mm: 0.0707195456622
+  Return_FinalRadius_mm: 2.00662659676e-07
+  Return_SettlingTime_s: 0.022661378322
+  Return_PeakCurrent_A: 1.20499153899
+  Return_PeakVoltage_V: 100
+  Return_CurrentSatRatio: 0
+  Return_VoltageSatRatio: 0
+  Unbalance_MaxRadius_mm: 0.00589569266422
+  Unbalance_SteadyRmsRadius_mm: 0.000757167821308
+  Unbalance_PeakCurrent_A: 0.480132627938
+  Unbalance_MaxTrackingError_A: 0.0851356796465
+  Unbalance_PeakVoltage_V: 6.71454466612
+  Unbalance_CurrentSatRatio: 0
+  Unbalance_VoltageSatRatio: 0
+  Unbalance_DominantFrequency_Hz: 214.97850215
+  Unbalance_FrequencyErrorRatio: 0.00779152854045
+  Stable: 1
+  Score: 1.7860647926
+  FailureReason: 
+
+Minimum unbalance steady RMS radius case:
+  Case_ID: 16
+  Kp_r: 25000
+  Ki_r: 200000
+  Kd_r: 150
+  Return_MaxRadius_mm: 0.0707195784685
+  Return_FinalRadius_mm: 1.47030029757e-06
+  Return_SettlingTime_s: 0.0577406810776
+  Return_PeakCurrent_A: 1.21942474817
+  Return_PeakVoltage_V: 100
+  Return_CurrentSatRatio: 0
+  Return_VoltageSatRatio: 0
+  Unbalance_MaxRadius_mm: 0.00744681378961
+  Unbalance_SteadyRmsRadius_mm: 0.000749852485691
+  Unbalance_PeakCurrent_A: 0.34849168597
+  Unbalance_MaxTrackingError_A: 0.0528606950163
+  Unbalance_PeakVoltage_V: 4.35742271814
+  Unbalance_CurrentSatRatio: 0
+  Unbalance_VoltageSatRatio: 0
+  Unbalance_DominantFrequency_Hz: 214.97850215
+  Unbalance_FrequencyErrorRatio: 0.00779152854045
+  Stable: 1
+  Score: 2.18116886442
+  FailureReason: 
+
+Minimum return settling time case:
+  Case_ID: 26
+  Kp_r: 35000
+  Ki_r: 200000
+  Kd_r: 250
+  Return_MaxRadius_mm: 0.0707146088618
+  Return_FinalRadius_mm: 6.65773821535e-05
+  Return_SettlingTime_s: 0.0158997473205
+  Return_PeakCurrent_A: 1.65746093586
+  Return_PeakVoltage_V: 120
+  Return_CurrentSatRatio: 0
+  Return_VoltageSatRatio: 0.000479558805899
+  Unbalance_MaxRadius_mm: 0.00521896080964
+  Unbalance_SteadyRmsRadius_mm: 0.000759905227887
+  Unbalance_PeakCurrent_A: 0.499720385402
+  Unbalance_MaxTrackingError_A: 0.0868980706533
+  Unbalance_PeakVoltage_V: 6.89852075178
+  Unbalance_CurrentSatRatio: 0
+  Unbalance_VoltageSatRatio: 0
+  Unbalance_DominantFrequency_Hz: 214.97850215
+  Unbalance_FrequencyErrorRatio: 0.00779152854045
+  Stable: 1
+  Score: 1.81941058426
+  FailureReason: 
+
+Maximum peak current case:
+  Case_ID: 25
+  Kp_r: 35000
+  Ki_r: 200000
+  Kd_r: 150
+  Return_MaxRadius_mm: 0.0707146137188
+  Return_FinalRadius_mm: 4.12437492588e-05
+  Return_SettlingTime_s: 0.0396186391174
+  Return_PeakCurrent_A: 1.68414246636
+  Return_PeakVoltage_V: 120
+  Return_CurrentSatRatio: 0
+  Return_VoltageSatRatio: 0.000519501278772
+  Unbalance_MaxRadius_mm: 0.00649390538829
+  Unbalance_SteadyRmsRadius_mm: 0.000752494624146
+  Unbalance_PeakCurrent_A: 0.382218049411
+  Unbalance_MaxTrackingError_A: 0.055454927724
+  Unbalance_PeakVoltage_V: 4.57388710718
+  Unbalance_CurrentSatRatio: 0
+  Unbalance_VoltageSatRatio: 0
+  Unbalance_DominantFrequency_Hz: 214.97850215
+  Unbalance_FrequencyErrorRatio: 0.00779152854045
+  Stable: 1
+  Score: 2.09211372114
+  FailureReason: 

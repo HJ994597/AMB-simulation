@@ -1,0 +1,5 @@
+Parameter,Unit,Level_A_Recommended,Level_B_Conditional,Level_C_Redesign,Engineering_Basis
+Position sensor noise std,um,<= 2,> 2 to 10,> 10,"Moderate grid passed through 10 um, but stress failures increase above 10 um"
+Sensor LPF time constant,ms,0.3 to 1.0,> 1 to 2,> 2,"0.5 to 1 ms gives useful filtering without the 5 ms stress-grid lag"
+Controller sample time,ms,<= 0.2,> 0.2 to 1,> 1,"0.2 ms gives 5 kHz sampling and 23.1 samples per synchronous cycle"
+Total control delay,ms,<= 0.2,> 0.2 to 2,> 2,"0.2 ms contributes about 15.6 deg synchronous delay phase"

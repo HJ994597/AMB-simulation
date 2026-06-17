@@ -1,0 +1,61 @@
+AMB axial PID + R-L coil + voltage limit sweep analysis
+Generated: 03-Jun-2026 21:19:25
+
+Input CSV: C:\Users\HJ\Documents\磁悬浮轴承\pdAMB-1dof\results\AMB_Axial_PID_RLCoil_ParamSweep_Results.csv
+
+Total cases: 81
+Stable cases: 81
+Unstable / failed cases: 0
+Cases with any voltage saturation: 57
+Cases with voltage saturation ratio >= 5%: 0
+Cases with any current-reference saturation: 0
+Cases with current-reference saturation ratio >= 5%: 0
+
+Limiting cases:
+Maximum displacement:
+  case_id = 21
+  m = 800 kg, L = 40 mH, Udc = 80 V, z0 = 0.3 mm
+  max_abs_z = 0.300011 mm
+  settling_time = 0.142267 s
+  max_tracking_error = 4.54882 A
+  max_abs_u = 80 V
+  voltage_sat_ratio = 0.00359604
+  stable = 1
+  failure_reason = NaN
+
+Maximum current tracking error:
+  case_id = 55
+  m = 1800 kg, L = 10 mH, Udc = 80 V, z0 = 0.05 mm
+  max_abs_z = 0.05 mm
+  settling_time = 0.13963 s
+  max_tracking_error = 5.39014 A
+  max_abs_u = 80 V
+  voltage_sat_ratio = 0.00219649
+  stable = 1
+  failure_reason = NaN
+
+Maximum voltage demand:
+  case_id = 9
+  m = 800 kg, L = 10 mH, Udc = 200 V, z0 = 0.3 mm
+  max_abs_z = 0.3 mm
+  settling_time = 0.141977 s
+  max_tracking_error = 4.54882 A
+  max_abs_u = 200 V
+  voltage_sat_ratio = 0.00139595
+  stable = 1
+  failure_reason = NaN
+
+Slowest settling:
+  case_id = 75
+  m = 1800 kg, L = 40 mH, Udc = 80 V, z0 = 0.3 mm
+  max_abs_z = 0.3 mm
+  settling_time = 0.213458 s
+  max_tracking_error = 0.859856 A
+  max_abs_u = 68.7885 V
+  voltage_sat_ratio = 0
+  stable = 1
+  failure_reason = NaN
+
+
+Udc recommendation:
+Minimum acceptable scanned Udc = 80 V. Use the next higher practical voltage rating as engineering margin.

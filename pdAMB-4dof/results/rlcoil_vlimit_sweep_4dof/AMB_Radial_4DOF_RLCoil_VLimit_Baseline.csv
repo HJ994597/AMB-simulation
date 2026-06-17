@@ -1,0 +1,2 @@
+Case,x0_mm,y0_mm,theta_x0_mrad,theta_y0_mrad,max_rA_mm,max_rB_mm,final_rA_mm,final_rB_mm,final_theta_x_mrad,final_theta_y_mrad,peak_current_A,peak_force_N,current_sat_ratio,pass
+Baseline_RLCoil_VLimit,0,0,0,0,0.00584701849625357,0.00250091319945731,0.00182643583240201,0.000591856668847929,0.000734133599765111,0.00209631066939244,0.809734837869891,495.793283160739,0,1

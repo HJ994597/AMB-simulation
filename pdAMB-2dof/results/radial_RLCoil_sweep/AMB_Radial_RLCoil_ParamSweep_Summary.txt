@@ -1,0 +1,17 @@
+Radial 2-DOF AMB R-L Coil Parameter Sweep Summary
+Date: 2026-06-05
+
+Total cases: 81
+Stable cases: 81
+Failed cases: 0
+
+Acceptance: max radius < 0.300 mm, voltage/current-reference saturation ratio < 5.0%, frequency error < 2%.
+
+Maximum radius: 0.0120462706 mm, case 79
+Maximum steady RMS radius: 0.0015605072 mm, case 25
+Maximum current tracking error: 0.310903796 A, case 79
+Maximum voltage saturation ratio: 0%, case 1
+Maximum actual current: 0.961445412 A, case 73
+
+Case details for worst maximum radius:
+Case 79: speed=13000 rpm, unbalance=1764 g*mm, L=40 mH, Udc=80 V, stable=1

@@ -1,0 +1,41 @@
+AMB radial 4DOF R-L coil voltage-limit parameter sweep summary
+Generated: 2026-06-08 22:17:57
+Total cases: 81
+Passed cases: 81
+Failed cases: 0
+Worst station radius case:
+  CaseIndex: 81
+  rpm: 18000
+  unbalance_gmm: 2646
+  Lcoil_mH: 40
+  Udc_V: 160
+  F_unb_amp_N: 9401.3903683
+  M_unb_amp_Nm: 1880.27807366
+  max_rA_mm: 0.0232944393177
+  max_rB_mm: 0.0101491776085
+  max_station_radius_mm: 0.0232944393177
+  final_rA_mm: 0.00658610824262
+  final_rB_mm: 0.00206709955872
+  peak_current_A: 3.56415105537
+  peak_voltage_V: 160
+  current_sat_ratio: 0
+  voltage_sat_ratio: 0.134513292268
+  pass: 1
+Worst voltage demand case:
+  CaseIndex: 81
+  rpm: 18000
+  unbalance_gmm: 2646
+  Lcoil_mH: 40
+  Udc_V: 160
+  F_unb_amp_N: 9401.3903683
+  M_unb_amp_Nm: 1880.27807366
+  max_rA_mm: 0.0232944393177
+  max_rB_mm: 0.0101491776085
+  max_station_radius_mm: 0.0232944393177
+  final_rA_mm: 0.00658610824262
+  final_rB_mm: 0.00206709955872
+  peak_current_A: 3.56415105537
+  peak_voltage_V: 160
+  current_sat_ratio: 0
+  voltage_sat_ratio: 0.134513292268
+  pass: 1

@@ -1,0 +1,15 @@
+AMB axial PID + R-L coil + voltage limit parameter sweep summary
+Generated: 01-Jun-2026 20:53:42
+
+Total cases: 81
+Stable cases: 81
+Unstable / failed cases: 0
+
+Worst case selected by combined severity score:
+case_id = 27
+m = 800 kg, L = 40 mH, Udc = 200 V, z0 = 0.3 mm
+max_abs_z = 0.300002 mm
+max_abs_current_tracking_error = 4.54882 A
+max_abs_u = 200 V
+stable = 1
+failure_reason = 

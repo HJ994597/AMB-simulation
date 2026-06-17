@@ -1,0 +1,2 @@
+Case,x0_mm,y0_mm,theta_x0_mrad,theta_y0_mrad,max_rA_mm,max_rB_mm,final_rA_mm,final_rB_mm,final_theta_x_mrad,final_theta_y_mrad,peak_current_A,peak_force_N,current_sat_ratio,pass
+FixedSpeed_13000rpm_U882gmm_zU0p20m,0,0,0,0,0.00551590512640883,0.00223607976846451,0.00159125194150866,0.000407827710371284,0.000695482257906451,0.00166269507660555,0.768605219699794,476.728113744597,0,1

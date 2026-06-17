@@ -1,0 +1,77 @@
+Radial 2-DOF AMB Sensor/Digital-Control Parameter Sweep Summary
+Date: 2026-06-10
+
+Acceptance: max radius < 0.300 mm, steady RMS radius < 0.010 mm, voltage/current saturation ratio < 5%.
+
+Total cases: 81
+Stable cases: 81
+Failed cases: 0
+
+Stable parameter envelope from tested grid:
+  max position noise std: 10 um
+  max sensor low-pass tau: 2 ms
+  max sample time: 1 ms
+  max control delay: 1 ms
+
+Worst maximum radius case:
+  Case_ID: 79
+  PositionNoise_um: 10
+  VelocityNoise_mms: 0.1
+  SensorTau_ms: 2
+  SampleTime_ms: 1
+  ControlDelay_ms: 0
+  MaxRadius_mm: 0.0171028529633
+  SteadyRmsRadius_mm: 0.00459021721935
+  PeakCurrent_A: 0.629845285006
+  MaxTrackingError_A: 0.432015627023
+  PeakVoltage_V: 34.4453559318
+  VoltageSatRatio: 0
+  CurrentRefSatRatio: 0
+  X_MeasurementRmsError_um: 5.33503670206
+  Y_MeasurementRmsError_um: 4.8207227763
+  Xdot_MeasurementRmsError_mms: 0.823376349677
+  Ydot_MeasurementRmsError_mms: 0.826931002272
+  Stable: 1
+  FailureReason: 
+
+Worst peak voltage case:
+  Case_ID: 61
+  PositionNoise_um: 10
+  VelocityNoise_mms: 0.1
+  SensorTau_ms: 0.1
+  SampleTime_ms: 1
+  ControlDelay_ms: 0
+  MaxRadius_mm: 0.0101835371229
+  SteadyRmsRadius_mm: 0.00480237725277
+  PeakCurrent_A: 1.0897365598
+  MaxTrackingError_A: 1.547364901
+  PeakVoltage_V: 120
+  VoltageSatRatio: 0.000209030100334
+  CurrentRefSatRatio: 0
+  X_MeasurementRmsError_um: 10.2294652543
+  Y_MeasurementRmsError_um: 10.4170491785
+  Xdot_MeasurementRmsError_mms: 0.621605392371
+  Ydot_MeasurementRmsError_mms: 0.619055406556
+  Stable: 1
+  FailureReason: 
+
+Worst steady RMS radius case:
+  Case_ID: 62
+  PositionNoise_um: 10
+  VelocityNoise_mms: 0.1
+  SensorTau_ms: 0.1
+  SampleTime_ms: 1
+  ControlDelay_ms: 0.2
+  MaxRadius_mm: 0.0115470796918
+  SteadyRmsRadius_mm: 0.00645269584977
+  PeakCurrent_A: 1.13156911916
+  MaxTrackingError_A: 1.55300309806
+  PeakVoltage_V: 120
+  VoltageSatRatio: 0.000329933188529
+  CurrentRefSatRatio: 0
+  X_MeasurementRmsError_um: 10.1149331164
+  Y_MeasurementRmsError_um: 10.3373032546
+  Xdot_MeasurementRmsError_mms: 0.797154090298
+  Ydot_MeasurementRmsError_mms: 0.800258791989
+  Stable: 1
+  FailureReason: 

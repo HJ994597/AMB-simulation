@@ -1,6 +1,8 @@
 # MATLAB / Simulink generated cache files
 slprj/
 *.slxc
+*.mex*
+*.log
 
 # MATLAB autosave and temporary files
 *.asv
@@ -8,3 +10,13 @@ slprj/
 
 # Office lock files
 ~$*
+
+# Generated presentation/document render artifacts
+outputs/
+**/outputs/
+docx_render_qa*/
+artifact-build-manifest.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
